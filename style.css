@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    margin-top: 20px;
+    color: #2c3e50;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #34495e;
+}
+
+/* Search */
+#searchInput {
+    padding: 10px 16px;
+    width: 260px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    margin: 15px 0;
+}
+
+/* Filters */
+.filters {
+    margin: 15px 0;
+}
+
+.filters button {
+    padding: 10px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background-color: #2980b9;
+}
+
+/* Containers */
+#event-container,
+#saved-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Cards */
+.event-card {
+    background: white;
+    width: 260px;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.18);
+}
+
+.event-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.event-card p {
+    margin: 6px 0;
+    color: #555;
+}
+
+/* Buttons inside cards */
+.event-card button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2ecc71;
+    color: white;
+    cursor: pointer;
+}
+
+.event-card button:hover {
+    background-color: #27ae60;
+}
+
+/* Saved cards */
+.saved-card {
+    border-left: 6px solid #f1c40f;
+}

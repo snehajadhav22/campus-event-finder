@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Event Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎓 Campus Event Finder</h1>
+
+    <!-- Search Bar -->
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search events..." 
+        onkeyup="searchEvents()"
+    >
+
+    <!-- Filters -->
+    <div class="filters">
+        <button onclick="filterEvents('All')">All</button>
+        <button onclick="filterEvents('Tech')">Tech</button>
+        <button onclick="filterEvents('Cultural')">Cultural</button>
+        <button onclick="filterEvents('Sports')">Sports</button>
+    </div>
+
+    <!-- Saved Events -->
+    <h2>⭐ Saved Events</h2>
+    <div id="saved-container"></div>
+
+    <!-- All Events -->
+    <h2>📅 Upcoming Events</h2>
+    <div id="event-container"></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
